@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PotentialScouting: scouting Career Mode FIFA 23</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#home">PotentialScouting</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"></nav>
+</header>
+
+<main>
+  <section id="home">
+    <h1>Scout smart. Build your legacy.</h1>
+    <p>Alat scouting dan manajemen untuk Career Mode FIFA 23.</p>
+    <form id="calc">
+      <h2>Hitung ruang berkembang</h2>
+      <label>OVR <input id="ovr" type="number" min="1" max="99" inputmode="numeric" required></label>
+      <label>POT <input id="pot" type="number" min="1" max="99" inputmode="numeric" required></label>
+      <button>Hitung</button>
+      <div class="bar"><span id="now"></span><span id="grow"></span></div>
+      <output id="result" aria-live="polite">Isi OVR dan POT pemain dari game.</output>
+    </form>
+  </section>
+  <section id="page" hidden>
+    <h1 id="title"></h1>
+    <p id="desc"></p>
+    <p id="status" class="soon"></p>
+  </section>
+</main>
+
+<footer>Proyek penggemar independen. Tidak berafiliasi dengan EA SPORTS atau FIFA.</footer>
+<script src="app.js"></script>
+</body>
+</html>
